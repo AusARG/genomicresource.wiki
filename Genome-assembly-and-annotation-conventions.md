@@ -34,5 +34,7 @@ UniVec screening of assembly for vector contamination.
 UniVec Vector searching using BLASTN
 
 ```
-blastn -db pbadapters/UniVecDB -query input file.fasta -task blastn -reward 1 -penalty -5 -gapopen 3 -gapextend 3 -dust yes -soft_masking true -evalue 700 -searchsp 1750000000000 -outfmt "6 qseqid sseqid length score qstart qend qlen pident"
+blastn -db pbadapters/UniVecDB -query input file.fasta -task blastn \
+-reward 1 -penalty -5 -gapopen 3 -gapextend 3 -dust yes -soft_masking true -evalue 700 -searchsp 1750000000000 \
+-outfmt "6 qseqid sseqid length score qstart qend qlen pident"
 ```
