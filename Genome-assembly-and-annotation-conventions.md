@@ -5,3 +5,17 @@
 3. Sequence headers may include `md5sum` of the sequence string in the description part to know if the file gets corrupted or if some else has modified bases in the sequences since the release.
 4. If the genome is soft or hard masked for repeats, then creating versions of the assembly with `sm.fa`, `hm.fa` suffix may be useful.
 5. Preferably, the order of the sequences in the assembly output should reflect the order of chromosomes if this information is known. If not, the convention is to have sequences ordered based on their size. This doesn't mean changing sequence IDs. Just the order in which they appear in the file.
+
+## HiFi raw data trimming
+
+```
+                    AACGGAGGAGGAGGA             PCR primer
+....................===============             matches
+AAAAAAAAAAAAAAAAAATTAACGGAGGAGGAGGA             UniVec gnl|uv|NGB00973.1:1-35 Pacific Biosciences C2 Primer
+  ATCTCTCTCAACAACAACAACGGAGGAGGAGGAAAAGAGAGAGAT pacbio xml Left Adapter
+  ATCTCTCTCTTTTCCTCCTCCTCCGTTGTTGTTGTTGAGAGAGAT Univec gnl|uv|NGB00972.1:1-45 Pacific Biosciences Blunt Adapter
+  =========.....=..=..=...=..=..=.....========= matches
+
+
+AAGCAGTGGTATCAACGCAGAGTACT  primer adapter from https://www.pacb.com/wp-content/uploads/Application-Note-Considerations-for-Using-the-Low-and-Ultra-Low-DNA-Input-Workflows-for-Whole-Genome-Sequencing.pdf
+```
