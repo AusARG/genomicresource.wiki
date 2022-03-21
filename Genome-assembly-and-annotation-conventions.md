@@ -21,3 +21,18 @@ AAAAAAAAAAAAAAAAAATTAACGGAGGAGGAGGA             UniVec gnl|uv|NGB00973.1:1-35 Pa
 
 AAGCAGTGGTATCAACGCAGAGTACT  primer adapter from https://www.pacb.com/wp-content/uploads/Application-Note-Considerations-for-Using-the-Low-and-Ultra-Low-DNA-Input-Workflows-for-Whole-Genome-Sequencing.pdf
 ```
+
+UniVec screening of assembly for vector contamination.
+
+1. [About VecScreen](https://www.ncbi.nlm.nih.gov/tools/vecscreen/about/)
+2. [Interpretation of results](https://www.ncbi.nlm.nih.gov/tools/vecscreen/interpretation/)
+3. [Contamination](https://www.ncbi.nlm.nih.gov/tools/vecscreen/contam/)
+4. [UniVec Database](https://www.ncbi.nlm.nih.gov/tools/vecscreen/univec/)
+5. [UniVec Stats](https://www.ncbi.nlm.nih.gov/tools/vecscreen/uvcurrent/#Statistics)
+6. [UniVec Contents](https://www.ncbi.nlm.nih.gov/tools/vecscreen/uvcurrent/#Replist)
+
+UniVec Vector searching using BLASTN
+
+```
+blastn -db pbadapters/UniVecDB -query input file.fasta -task blastn -reward 1 -penalty -5 -gapopen 3 -gapextend 3 -dust yes -soft_masking true -evalue 700 -searchsp 1750000000000 -outfmt "6 qseqid sseqid length score qstart qend qlen pident"
+```
