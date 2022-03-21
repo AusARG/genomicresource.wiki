@@ -11,11 +11,11 @@
 See the VGP tutorial [here](https://training.galaxyproject.org/training-material//topics/assembly/tutorials/vgp_genome_assembly/tutorial.html#get-data) for details.
 
 ```
-                    AACGGAGGAGGAGGA             PCR primer
+                    AACGGAGGAGGAGGA             PCR primer from PacBio Run XML
 ....................===============             matches
 AAAAAAAAAAAAAAAAAATTAACGGAGGAGGAGGA             UniVec gnl|uv|NGB00973.1:1-35 Pacific Biosciences C2 Primer
-  ATCTCTCTCAACAACAACAACGGAGGAGGAGGAAAAGAGAGAGAT pacbio xml Left Adapter
-  ATCTCTCTCTTTTCCTCCTCCTCCGTTGTTGTTGTTGAGAGAGAT Univec gnl|uv|NGB00972.1:1-45 Pacific Biosciences Blunt Adapter
+  ATCTCTCTCAACAACAACAACGGAGGAGGAGGAAAAGAGAGAGAT PacBio Run XML Left Adapter, VGP first adapter
+  ATCTCTCTCTTTTCCTCCTCCTCCGTTGTTGTTGTTGAGAGAGAT Univec gnl|uv|NGB00972.1:1-45 Pacific Biosciences Blunt Adapter, VGP second adapter
   =========.....=..=..=...=..=..=.....========= matches
 
 
