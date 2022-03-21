@@ -8,6 +8,8 @@
 
 ## HiFi raw data trimming
 
+See the VGP tutorial [here](https://training.galaxyproject.org/training-material//topics/assembly/tutorials/vgp_genome_assembly/tutorial.html#get-data) for details.
+
 ```
                     AACGGAGGAGGAGGA             PCR primer
 ....................===============             matches
