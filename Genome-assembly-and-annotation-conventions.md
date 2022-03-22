@@ -18,8 +18,8 @@ AAAAAAAAAAAAAAAAAATTAACGGAGGAGGAGGA             UniVec gnl|uv|NGB00973.1:1-35 Pa
   ATCTCTCTCTTTTCCTCCTCCTCCGTTGTTGTTGTTGAGAGAGAT Univec gnl|uv|NGB00972.1:1-45 Pacific Biosciences Blunt Adapter, VGP second adapter
   =========.....=..=..=...=..=..=.....========= matches
 
-
-AAGCAGTGGTATCAACGCAGAGTACT  primer adapter from https://www.pacb.com/wp-content/uploads/Application-Note-Considerations-for-Using-the-Low-and-Ultra-Low-DNA-Input-Workflows-for-Whole-Genome-Sequencing.pdf
+1. `TAGAGAGAGAAAAGGAGGAGGAGGCAACAACAACAACTCTCTCTA` is labelled as the Right Adapter in PacBio Run XML. This is reverse (not reverse complement) of the PacBio Left Adapter.
+2. `AAGCAGTGGTATCAACGCAGAGTACT`  primer adapter from https://www.pacb.com/wp-content/uploads/Application-Note-Considerations-for-Using-the-Low-and-Ultra-Low-DNA-Input-Workflows-for-Whole-Genome-Sequencing.pdf
 ```
 
 UniVec screening of assembly for vector contamination.
